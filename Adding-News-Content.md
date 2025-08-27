@@ -2,7 +2,7 @@ There are two ways of adding news content to the Europe News feed, Pages and New
 
 [News and Communication Page](https://bcdglobal.sharepoint.com/sites/OperationsKB/SitePages/News-and-Communications.aspx)
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/8755fef9-1786-4f09-84ff-65548902d7ed" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/8755fef9-1786-4f09-84ff-65548902d7ed" />
 
 The Europe News page is a subsite of the OKB environment.
 
